@@ -8,5 +8,8 @@ usuario:
 agendador-tarefas:
   url: http://localhost:8081/tarefas
 
+notificacao:
+  url: http://localhost:8082/email
+
 server:
   port: 8083
