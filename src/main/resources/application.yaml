@@ -3,10 +3,10 @@ spring:
     name: bff-hermes
 
 usuario:
-  url: localhost:8080/usuario
+  url: http://localhost:8080/usuario
 
 agendador-tarefas:
-  url: localhost:8081/tarefas
+  url: http://localhost:8081/tarefas
 
 server:
   port: 8083
